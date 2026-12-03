@@ -1,0 +1,12 @@
+# This descriptor drives template package creation in the packaging pipeline.
+schemaVersion: 1
+
+identity: Azure.Functions.Templates.CosmosDbTypeScript
+description: Create a TypeScript Azure Functions app that processes Azure Cosmos DB changes, with Bicep infrastructure for deployment using azd.
+
+projects:
+  - name: Azure Functions Cosmos DB QuickStart (TypeScript)
+    shortName: functions-quickstart-typescript-cosmosdb
+    root: .
+    stack: node
+    language: "TypeScript"
